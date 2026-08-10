@@ -1,3 +1,6 @@
+# [Moved to Codeberg](https://codeberg.org/km7dev/gdps-hub-mod)
+
+
 # GDPS Hub
 
 Preview private servers on GDPS Hub and play levels, or just take a look at what a server has to offer. If you have the GDPS Switcher mod enabled, you can save mods to it.
